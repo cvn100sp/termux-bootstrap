@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/system/bin/sh
 
 set -e
 
@@ -28,7 +28,7 @@ mkdirs() {
   cecho g "Done!"
 }
 
-packages="fish fzf git git-crypt neovim openssh rsync termux-api vim wget"
+packages="fish fzf git git-crypt neovim openssh rsync termux-api vim wget nano clang openssh"
 
 cecho g "¶ Updating default packages"
 pkg update -y
